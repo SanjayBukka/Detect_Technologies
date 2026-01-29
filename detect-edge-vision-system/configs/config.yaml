@@ -1,0 +1,4 @@
+# Central place for configuration values
+# Stores thresholds and model paths
+# Helps avoid hardcoding in scripts
+# Easy to update per deployment
